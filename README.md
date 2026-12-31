@@ -235,6 +235,13 @@ Output: `release\CineLibraryEssentials_Setup_<version>.exe`
 - **TMDb API** for metadata (key embedded - get your own at [themoviedb.org](https://www.themoviedb.org/settings/api) if you want to swap it)
 
 ---
+### The Story Behind CineLibrary Essentials
+
+**The Problem I Didn't Know I Had**
+
+How helping a friend organize thousands of movies led me to build a tool that eventually became part of my own workflow.
+
+[Read the development story →](https://aungkokomm.github.io/blog/cinelibrary-essentials-the-problem-i-didn-t-know-i-had/)
 
 ## Credits
 
