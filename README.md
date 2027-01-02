@@ -252,4 +252,4 @@ How helping a friend organize thousands of movies led me to build a tool that ev
 
 ---
 
-<p align="center"><sub>MIT licensed · © 2026 Aung Ko Ko · <a href="https://aungkokomm.github.io/">more of my apps</a></sub></p>
+<p align="center"><sub>MIT licensed · © 2027 Aung Ko Ko · <a href="https://aungkokomm.github.io/">more of my apps</a></sub></p>
